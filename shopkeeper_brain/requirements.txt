@@ -1,0 +1,25 @@
+# 核心框架
+fastapi
+uvicorn
+langgraph
+langchain-openai
+
+# 数据库
+pymilvus        # Milvus 客户端
+neo4j           # Neo4j 客户端
+pymongo         # MongoDB 客户端
+minio           # MinIO 客户端
+
+# AI 模型
+sentence-transformers  # 向量化模型
+# bge-m3                   # BGE-M3 向量化
+# flagcorrect               # 通义千问 API
+
+# 文档处理
+mineru                    # PDF 解析
+
+# 其他
+python-dotenv
+
+# 测试
+pytest
